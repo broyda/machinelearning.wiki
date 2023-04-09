@@ -17,9 +17,9 @@ print(regressor.coef_)
 print(regressor.intercept_)
 ```
 
-
+## Show unique values for a specific column
 ```python
-//
+df.BattingTeam.unique()
 ```
 
 
