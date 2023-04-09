@@ -20,6 +20,12 @@ print(regressor.intercept_)
 ## Show unique values for a specific column
 ```python
 df.BattingTeam.unique()
+df.BattingTeam.nunique()
+```
+
+## Length of a dataframe
+```python
+len(df)
 ```
 
 
