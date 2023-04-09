@@ -19,9 +19,27 @@ print(regressor.intercept_)
 
 ## Show unique values for a specific column
 ```python
-df.BattingTeam.unique()
+list(df.BattingTeam.unique())
+
+# No of unique values in this specific column
 df.BattingTeam.nunique()
+
+# Unique value and specific counts of that unique value
+df.BattingTeam.value_counts()
 ```
+
+<pre>
+Mumbai Indians                 27826
+Royal Challengers Bangalore    26512
+Kolkata Knight Riders          26192
+Chennai Super Kings            25128
+Rajasthan Royals               22777
+Sunrisers Hyderabad            18196
+Delhi Capitals                  7587
+Punjab Kings                    3388
+Gujarat Titans                  1971
+Lucknow Super Giants            1840
+</pre>
 
 ##  Show **sorted** unique values
 ```python
