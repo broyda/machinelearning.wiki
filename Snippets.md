@@ -23,6 +23,13 @@ df.BattingTeam.unique()
 df.BattingTeam.nunique()
 ```
 
+##  Show **sorted** unique values
+```python
+x = df.BattingTeam.unique()
+x.sort()
+x
+```
+
 ## Length of a dataframe
 ```python
 len(df)
@@ -33,4 +40,9 @@ len(df)
 df.columns
 ```
 
+## Rearrange columns so as to make it presentable
+
+```python
+mergedDF = mergedDF[['ID', 'Season', 'Venue', 'Team1', 'Team2', 'BattingTeam', 'innings', 'overs', 'ballnumber', 'batter', 'bowler', 'total_run']]
+```
 
