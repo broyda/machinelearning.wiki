@@ -27,5 +27,10 @@ df.BattingTeam.nunique()
 ```python
 len(df)
 ```
+## List columns of a dataframe
+
+```python
+df.columns
+```
 
 
