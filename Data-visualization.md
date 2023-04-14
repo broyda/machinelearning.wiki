@@ -10,7 +10,7 @@ X["age"].plot(kind="hist")
 describe()
 ```
 
-# Plot a histogram
+# Edit
 
 ```python
 
