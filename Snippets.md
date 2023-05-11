@@ -64,3 +64,8 @@ df.columns
 mergedDF = mergedDF[['ID', 'Season', 'Venue', 'Team1', 'Team2', 'BattingTeam', 'innings', 'overs', 'ballnumber', 'batter', 'bowler', 'total_run']]
 ```
 
+## Get CPU information
+```
+!cat /proc/cpuinfo
+!cat /proc/meminfo
+```
