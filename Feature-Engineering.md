@@ -1,6 +1,6 @@
 # Standard scalar vs min max scalar  
 Use standard scalar if the data follows Normal distributions, it tends to work well with most ML algorithms.  
-For some thing like image scaling (divide by 255), use min max scalar.  
+For some deep learning techniques like image scaling (divide by 255), use min max scalar.  
 
 # Robust scalar  
 
