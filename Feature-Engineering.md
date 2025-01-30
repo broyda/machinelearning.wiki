@@ -1,3 +1,8 @@
+# Handling missing values  
+Say, we replace the missing value of age with the median age everywhere in the dataset. We also create an extra feature which we set to 1 if age is missing, 0 otherwise. The advantage of this approach is that we attach some importance (via the 1 flag) to those records which has missing age.  
+
+
+
 # Standard scalar vs min max scalar  
 Use standard scalar if the data follows Normal distributions, it tends to work well with most ML algorithms.  
 For some deep learning techniques like image scaling (divide by 255), use min max scalar.  
