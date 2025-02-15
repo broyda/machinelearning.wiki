@@ -7,6 +7,13 @@ Say, we replace the missing value of age with the median age everywhere in the d
 Use standard scalar if the data follows Normal distributions, it tends to work well with most ML algorithms.  
 For some deep learning techniques like image scaling (divide by 255), use min max scalar.  
 
+# Categorical Encoding
+For nominal -> one hot encoding  
+For ordinal -> ordinal encoding  (developer need to specify the order)  
+For labels (categorical labels) -> Label encoding  
+
+The very first task is to identify which **type** of categorical variable the features are.  
+
 # Robust scalar  
 
 # Gaussian transformation
