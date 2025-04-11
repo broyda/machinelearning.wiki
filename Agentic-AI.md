@@ -16,3 +16,11 @@ model.string()
 ```
 Langgraph - for agents  
 LangGraph and LangSmith platform - Commercial  
+
+# Deploy options
+Gradio, civitai
+
+## Lecture 6
+Embedding models should not matter for regular usage, however, they matter a lot for domain specific use cases.  
+Every embedding model has a specified length.  
+Facenet. Convert image into embeddings, upload a fresh image and that searches the embeddings for a match. Can be done for audio.  
