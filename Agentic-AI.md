@@ -24,3 +24,12 @@ Gradio, civitai
 Embedding models should not matter for regular usage, however, they matter a lot for domain specific use cases.  
 Every embedding model has a specified length.  
 Facenet. Convert image into embeddings, upload a fresh image and that searches the embeddings for a match. Can be done for audio.  
+
+## Lecture 7 Tools
+```
+# Clears the chat from history
+chat.rewind()
+```
+For Gemini:  
+For workflows, curate the list of specific functions required for that particular step in the workflow using available_fns list.  
+enable_automatic_function_calling=true automatically calls the function without programmatically calling them  
