@@ -32,4 +32,5 @@ chat.rewind()
 ```
 For Gemini:  
 For workflows, curate the list of specific functions required for that particular step in the workflow using available_fns list.  
-enable_automatic_function_calling=true automatically calls the function without programmatically calling them  
+enable_automatic_function_calling=true automatically calls the function without programmatically calling them.    
+Agents are advanced that they can verify and retrigger tools.  
