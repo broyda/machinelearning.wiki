@@ -39,3 +39,13 @@ Agents are advanced that they can verify and retrigger tools.
 Techniques  - PEFT, LORA  
 RAG architecture has latency - integrating embedding system and then connect with the LLM. More tokens needed.  
 No need for retrieval after fine tuning.  
+
+## Lecture 10 CrewAI introduction
+CrewAI greatly simplifies in prompt chaining using a workflow pattern. Output from previous function becomes input to the next function.  
+```
+self.state['city'] = random city name returned from LLM
+```
+@start  
+@router  
+@listen("success") and @listen("failure")  
+obj.plot() generates a workflow diagram  
