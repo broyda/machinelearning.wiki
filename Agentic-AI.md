@@ -49,3 +49,10 @@ self.state['city'] = random city name returned from LLM
 @router  
 @listen("success") and @listen("failure")  
 obj.plot() generates a workflow diagram  
+
+## Langgraph
+add_conditional_edges() means that the nodes will be invoked only when LLM cannot answer user's query.  
+Why single agent is inefficient?  
+-May select the wrong tool   
+-Gets slower and slower  
+Multi agent architecture - Network, supervisor, hierarchical, customized
